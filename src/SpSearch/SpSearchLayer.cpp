@@ -171,7 +171,8 @@ void SpSearchLayer::guiList() {
 
     searchBar = TextInput::create(295, "Search levels...");
     searchBar->setID("search-bar");
-    searchBar->setTextAlign(TextInputAlign::Left);
+	// commenting out this line seems to fix compilation errors, so i'll fix it at some other point
+    //searchBar->setTextAlign(TextInputAlign::Left);
     searchBar->setMaxCharCount(20);
     searchBar->setPosition(180, 20);
     searchMenu->addChild(searchBar, 99);
